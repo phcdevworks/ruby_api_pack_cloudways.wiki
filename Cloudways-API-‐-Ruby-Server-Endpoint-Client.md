@@ -132,11 +132,3 @@ Upgrades the server to a new plan or configuration.
 ```ruby
 RubyApiPackCloudways::Api::CwServer.upgrade_server(server_id, { plan: 'premium' })
 ```
-
-## Testing
-
-Run tests to verify functionality:
-
-```bash
-rspec
-```
