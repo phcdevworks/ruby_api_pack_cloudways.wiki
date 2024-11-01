@@ -1,6 +1,3 @@
-
-# Cloudways API - Ruby Server Endpoint Client
-
 This gem provides a Ruby client for interacting with Cloudways server endpoints, enabling management of servers using Cloudways' API. Below are the available server endpoints and their usage.
 
 ## Installation
