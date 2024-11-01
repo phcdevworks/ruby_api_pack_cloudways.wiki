@@ -1,6 +1,3 @@
-
-# Cloudways API - Ruby List Endpoint Client
-
 This gem provides a Ruby client for interacting with Cloudways list endpoints, enabling retrieval of various resources from Cloudways' API. Below are the available list endpoints and their usage.
 
 ## Installation
